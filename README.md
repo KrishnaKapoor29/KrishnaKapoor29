@@ -3,7 +3,7 @@
 
 I work on STM32 firmware, sensor interfaces and Python tools for testing connected devices. I’m open to **embedded firmware roles** and **freelance projects**.
 
-[Email me](mailto:krishna6342kapoor@gmail.com) · [Explore the telemetry lab](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
+[Portfolio](https://krishnakapoor29.github.io/) · [Résumé](https://krishnakapoor29.github.io/Krishna-Kapoor-Resume.pdf) · [Email me](mailto:krishna6342kapoor@gmail.com) · [Explore the telemetry lab](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
 
 ## Engineering portfolio
 
