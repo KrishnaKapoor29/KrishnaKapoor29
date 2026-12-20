@@ -5,7 +5,19 @@ I work on STM32 firmware, sensor interfaces and Python tools for testing connect
 
 [Email me](mailto:krishna6342kapoor@gmail.com) · [Explore the telemetry lab](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
 
-## Featured work
+## Engineering portfolio
+
+These five standalone projects use the NUCLEO-F446RE. Each includes a wiring diagram, build instructions and source code. The controller provides a common signal for the MQTT, Python and validation examples.
+
+| Project | What to review |
+|---|---|
+| [ADC threshold controller](https://github.com/KrishnaKapoor29/stm32-adc-controller) | Bare-metal STM32F446 C/C++ controller with ADC hysteresis, LED output and serial telemetry |
+| [Four-bus diagnostics](https://github.com/KrishnaKapoor29/stm32-bus-diagnostics) | STM32 UART echo, SPI loopback, I2C address probe and bxCAN silent loopback |
+| [Serial to MQTT bridge](https://github.com/KrishnaKapoor29/mqtt-sensor-bridge) | STM32 serial telemetry to local MQTT with Python replay and Mosquitto integration tests |
+| [Signal anomaly inspector](https://github.com/KrishnaKapoor29/python-signal-inspector) | Two-state k-means anomaly detection for STM32 ADC logs with automated JSON reports |
+| [Embedded validation handbook](https://github.com/KrishnaKapoor29/embedded-validation-handbook) | Firmware requirements, interface specification, bench procedure and executable trace verification |
+
+## Integrated example
 
 ### [From sensor to MQTT](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
 
