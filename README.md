@@ -5,6 +5,10 @@ I work on STM32 firmware, sensor interfaces and Python tools for testing connect
 
 [Portfolio](https://krishnakapoor29.github.io/) · [Résumé](https://krishnakapoor29.github.io/Krishna-Kapoor-Resume.pdf) · [Email me](mailto:krishna6342kapoor@gmail.com) · [Explore the telemetry lab](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
 
+## [Embedded Projects · 30 STM32 labs](https://github.com/KrishnaKapoor29/embedded-projects)
+
+Follow the series from [GPIO basics](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/01-led-blinking-system) to [FreeRTOS sensor monitoring](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/18-freertos-sensor-monitoring-system), [Modbus RTU](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/26-modbus-rtu-industrial-controller) and [industrial data acquisition and control](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/30-complete-industrial-control-and-data-acquisition-unit). Each project includes C source, host tests, wiring notes and a bench procedure. Physical validation is pending.
+
 ## Engineering portfolio
 
 These five standalone projects use the NUCLEO-F446RE. Each includes a wiring diagram, build instructions and source code. The controller provides a common signal for the MQTT, Python and validation examples.
