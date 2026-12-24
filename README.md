@@ -1,8 +1,10 @@
-[![Krishna Kapoor — Embedded Systems Engineer in Bengaluru, India. Open to roles and freelance work. Explore 30 STM32 labs and 7 engineering repositories.](dashboard.svg)](https://krishnakapoor29.github.io/)
+[![Krishna Kapoor — Embedded Systems Engineer in Bengaluru, India. Open to roles and freelance work. GitHub statistics, languages, weekly activity and 3D contributions.](dashboard.svg)](https://krishnakapoor29.github.io/)
 
 <p align="center">
   <a href="https://krishnakapoor29.github.io/"><b>Portfolio</b></a>　 ·　 <a href="https://krishnakapoor29.github.io/Krishna-Kapoor-Resume.pdf"><b>Résumé</b></a>　 ·　 <a href="https://github.com/KrishnaKapoor29/embedded-projects"><b>30 STM32 labs</b></a>　 ·　 <a href="mailto:krishna6342kapoor@gmail.com"><b>Contact me</b></a>
 </p>
+
+[Dashboard refresh](https://github.com/KrishnaKapoor29/KrishnaKapoor29/actions/workflows/profile.yml) · Every 6 hours · Languages by bytes in public, non-fork repositories · Weekly bars and calendar heights use a logarithmic scale.
 
 ## Embedded firmware and connected devices
 
