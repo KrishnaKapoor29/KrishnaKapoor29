@@ -11,7 +11,7 @@
 
 Based in Bengaluru, India | Available for Freelance Projects and Engineering Collaborations.
 
----
+----
 
 ## About Me
 
