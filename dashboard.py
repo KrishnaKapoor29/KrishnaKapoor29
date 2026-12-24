@@ -294,3 +294,15 @@ ElementTree.fromstring(svg)
 
 Path('dashboard.svg').write_text(svg,encoding='utf8')
 
+
+# Share only the public chart series with the portfolio. No API access in the browser.
+summary = {
+    "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+    "repositories": len(repos),
+    "languages": [{"name": name, "color": colors.get(name, gray), "bytes": size}
+                  for name, size in top],
+    "commits": activity["totalCommitContributions"],
+    "start": days[0]["date"],
+    "counts": counts,
+}
+Path("activity.json").write_text(json.dumps(summary, separators=(",", ":")) + "\n", encoding="utf8")
