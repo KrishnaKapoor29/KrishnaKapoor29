@@ -1,39 +1,160 @@
-[![Krishna Kapoor — Embedded Systems Engineer in Bengaluru, India. Open to roles and freelance work. GitHub statistics, languages, weekly activity and 3D contributions.](dashboard.svg)](https://krishnakapoor29.github.io/)
+[![Krishna Kapoor — Embedded Systems Engineer](dashboard.svg)](https://krishnakapoor29.github.io/)
 
 <p align="center">
-  <a href="https://krishnakapoor29.github.io/"><b>Portfolio</b></a>　 ·　 <a href="https://krishnakapoor29.github.io/Krishna-Kapoor-Resume.pdf"><b>Résumé</b></a>　 ·　 <a href="https://github.com/KrishnaKapoor29/embedded-projects"><b>30 STM32 labs</b></a>　 ·　 <a href="mailto:krishna6342kapoor@gmail.com"><b>Contact me</b></a>
+  <a href="https://krishnakapoor29.github.io/"><b>Portfolio</b></a> ·
+  <a href="https://krishnakapoor29.github.io/Krishna-Kapoor-Resume.pdf"><b>Résumé</b></a> ·
+  <a href="https://github.com/KrishnaKapoor29/embedded-projects"><b>30 STM32 Labs</b></a> ·
+  <a href="mailto:krishna6342kapoor@gmail.com"><b>Contact Me</b></a>
 </p>
 
-[Dashboard refresh](https://github.com/KrishnaKapoor29/KrishnaKapoor29/actions/workflows/profile.yml) · Every 6 hours · Languages by bytes in public, non-fork repositories · Weekly bars and calendar heights use a logarithmic scale.
+**Embedded Systems Engineer | STM32 | ESP32 | Embedded C | FreeRTOS | Firmware Testing**
 
-## Embedded firmware and connected devices
+Based in Bengaluru, India | Available for Freelance Projects and Engineering Collaborations.
 
-I build STM32 and ESP32 firmware, connect sensors to MQTT, and write Python tools that help engineers diagnose failures. Based in Bengaluru, I’m open to **embedded engineering roles and freelance projects**.
+---
 
-### [Featured project · From sensor to MQTT](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
+## About Me
 
-A sensor suddenly reports **40°C**. Did the temperature change, or did a byte get corrupted in transit? Replay both cases without a board and follow the reading through the STM32 packet format, Python checks and MQTT gateway.
+I am an Embedded Systems Engineer focused on firmware development, microcontroller programming, hardware-software integration and embedded system verification.
 
-[Packet format](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/docs/protocol.md)　·　[Gateway code](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/gateway.py)　·　[Bench procedure](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/docs/bring-up.md)
+I work with STM32 and ESP32 platforms, develop embedded C/C++ applications, integrate communication protocols and build Python-based tools for firmware testing and diagnostics.
 
-## [Embedded Projects · 30 STM32 labs](https://github.com/KrishnaKapoor29/embedded-projects)
+My engineering interests include reliable firmware architecture, peripheral drivers, sensor integration, industrial communication and systematic software verification.
 
-Follow the series from [GPIO basics](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/01-led-blinking-system) to [FreeRTOS sensor monitoring](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/18-freertos-sensor-monitoring-system), [Modbus RTU](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/26-modbus-rtu-industrial-controller) and [industrial data acquisition and control](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/30-complete-industrial-control-and-data-acquisition-unit). Each project includes C source, host tests, wiring notes and a bench procedure. Physical validation is pending.
+## Technical Expertise
 
-## Engineering portfolio
-
-These five standalone projects use the NUCLEO-F446RE. Each includes a wiring diagram, build instructions and source code. The controller provides a common signal for the MQTT, Python and validation examples.
-
-| Project | What to review |
+| Category | Technologies |
 |---|---|
-| [ADC threshold controller](https://github.com/KrishnaKapoor29/stm32-adc-controller) | Bare-metal STM32F446 C/C++ controller with ADC hysteresis, LED output and serial telemetry |
-| [Four-bus diagnostics](https://github.com/KrishnaKapoor29/stm32-bus-diagnostics) | STM32 UART echo, SPI loopback, I2C address probe and bxCAN silent loopback |
-| [Serial to MQTT bridge](https://github.com/KrishnaKapoor29/mqtt-sensor-bridge) | STM32 serial telemetry to local MQTT with Python replay and Mosquitto integration tests |
-| [Signal anomaly inspector](https://github.com/KrishnaKapoor29/python-signal-inspector) | Two-state k-means anomaly detection for STM32 ADC logs with automated JSON reports |
-| [Embedded validation handbook](https://github.com/KrishnaKapoor29/embedded-validation-handbook) | Firmware requirements, interface specification, bench procedure and executable trace verification |
+| Programming | Embedded C, C++, Python |
+| Microcontrollers | STM32, ESP32, ARM Cortex-M |
+| RTOS | FreeRTOS |
+| Communication | UART, SPI, I2C, CAN, MQTT, Modbus RTU |
+| Peripherals | GPIO, ADC, PWM, Timers, Interrupts |
+| Development | STM32CubeIDE, GCC, Git, GitHub |
+| Testing | Unit Testing, Integration Testing, Python Test Automation |
+| Documentation | SRS, RTM, Test Plans, Test Reports |
 
-The telemetry demo uses synthetic captures. The 30 labs include host tests and Cortex-M4 builds. Physical board validation is pending.
+---
 
-## Work with me
+## Freelance Engineering Services
 
-I’m available for sensor integration, firmware debugging, Python test automation and engineering documentation. For a project estimate, [send me](mailto:krishna6342kapoor@gmail.com) your board or MCU, the behavior you expect and any logs you can share.
+I am available to support startups, hardware developers and engineering teams with embedded firmware assignments.
+
+### 1. STM32 Firmware Development
+- Embedded C firmware development.
+- GPIO, ADC, PWM and timer configuration.
+- UART, SPI, I2C and CAN integration.
+- Interrupt-driven applications.
+
+### 2. ESP32 and IoT Development
+- Sensor interfacing.
+- Wi-Fi and MQTT integration.
+- Embedded data acquisition.
+- IoT communication and monitoring.
+
+### 3. Firmware Debugging
+- Existing firmware analysis.
+- Peripheral communication debugging.
+- Software fault investigation.
+- Firmware optimization and troubleshooting.
+
+### 4. FreeRTOS Development
+- Task creation and scheduling.
+- Queues, semaphores and mutexes.
+- Inter-task communication.
+- RTOS application integration.
+
+### 5. Firmware Testing and Verification
+- Software test plan development.
+- Test case preparation.
+- Requirement Traceability Matrix (RTM).
+- Functional and integration verification.
+- Python-based test automation.
+
+### 6. Embedded Engineering Documentation
+- Software Requirements Specification (SRS).
+- Software Test Plans.
+- Test Reports.
+- Interface specifications.
+- Technical documentation.
+
+**Engagement:** Short-term assignments, project-based development and technical collaborations.
+
+**Pricing:** Based on project scope and deliverables.
+
+---
+
+## Featured Project — From Sensor to MQTT
+
+[firmware-telemetry-lab](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
+
+A sensor suddenly reports **40°C**. Did the temperature change, or did a byte get corrupted in transit?
+
+This project demonstrates sensor telemetry, STM32 packet formatting, Python validation and MQTT gateway integration using replayable test data.
+
+- [Packet Format](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/docs/protocol.md)
+- [Gateway Code](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/gateway.py)
+- [Bench Procedure](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/docs/bring-up.md)
+
+---
+
+## Embedded Projects — 30 STM32 Labs
+
+[Explore all 30 STM32 projects](https://github.com/KrishnaKapoor29/embedded-projects)
+
+A practical embedded development series covering:
+
+- [GPIO Basics](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/01-led-blinking-system)
+- [FreeRTOS Sensor Monitoring](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/18-freertos-sensor-monitoring-system)
+- [Modbus RTU Industrial Controller](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/26-modbus-rtu-industrial-controller)
+- [Industrial Control and Data Acquisition](https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/30-complete-industrial-control-and-data-acquisition-unit)
+
+Each project includes C source code, host tests, wiring notes and a bench procedure. Physical validation is pending where indicated in individual project documentation.
+
+---
+
+## Engineering Portfolio
+
+These five standalone projects use the NUCLEO-F446RE.
+
+| Project | Technical demonstration |
+|---|---|
+| [ADC Threshold Controller](https://github.com/KrishnaKapoor29/stm32-adc-controller) | Bare-metal STM32F446 C/C++ controller with ADC hysteresis, LED output and serial telemetry |
+| [Four-Bus Diagnostics](https://github.com/KrishnaKapoor29/stm32-bus-diagnostics) | UART echo, SPI loopback, I2C address probe and bxCAN silent loopback |
+| [Serial to MQTT Bridge](https://github.com/KrishnaKapoor29/mqtt-sensor-bridge) | STM32 serial telemetry, Python replay and Mosquitto integration tests |
+| [Signal Anomaly Inspector](https://github.com/KrishnaKapoor29/python-signal-inspector) | K-means anomaly detection for STM32 ADC logs with automated JSON reports |
+| [Embedded Validation Handbook](https://github.com/KrishnaKapoor29/embedded-validation-handbook) | Firmware requirements, interface specifications, bench procedures and executable trace verification |
+
+The telemetry demonstration uses synthetic captures. Host tests and Cortex-M4 builds are included. Physical board validation is pending where stated in project documentation.
+
+---
+
+## Work With Me
+
+Looking for support with embedded firmware development, STM32/ESP32 integration, firmware debugging, IoT communication or software verification?
+
+I would be happy to discuss your technical requirements.
+
+**To request a project estimate, share:**
+
+1. Your microcontroller or development board.
+2. Project requirements and expected functionality.
+3. Existing source code, if available.
+4. Expected deliverables and timeline.
+
+**Contact:** krishna6342kapoor@gmail.com
+
+**LinkedIn:** https://www.linkedin.com/in/krishnakapoor290395/
+
+**GitHub:** https://github.com/KrishnaKapoor29
+
+**Location:** Bengaluru, Karnataka, India
+
+---
+
+<p align="center">
+  <b>Building Reliable Embedded Systems, One Project at a Time.</b>
+</p>
+
+[![Dashboard Refresh](https://img.shields.io/badge/GitHub-Dashboard-blue)](https://github.com/KrishnaKapoor29/KrishnaKapoor29/actions/workflows/profile.yml)
+
