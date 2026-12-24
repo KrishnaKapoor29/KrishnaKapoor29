@@ -1,9 +1,18 @@
-# Krishna Kapoor
-**Embedded Systems Engineer · Bengaluru, India**
+[![Krishna Kapoor — Embedded Systems Engineer in Bengaluru, India. Open to roles and freelance work. Explore 30 STM32 labs and 7 engineering repositories.](dashboard.svg)](https://krishnakapoor29.github.io/)
 
-I work on STM32 firmware, sensor interfaces and Python tools for testing connected devices. I’m open to **embedded firmware roles** and **freelance projects**.
+<p align="center">
+  <a href="https://krishnakapoor29.github.io/"><b>Portfolio</b></a>　 ·　 <a href="https://krishnakapoor29.github.io/Krishna-Kapoor-Resume.pdf"><b>Résumé</b></a>　 ·　 <a href="https://github.com/KrishnaKapoor29/embedded-projects"><b>30 STM32 labs</b></a>　 ·　 <a href="mailto:krishna6342kapoor@gmail.com"><b>Contact me</b></a>
+</p>
 
-[Portfolio](https://krishnakapoor29.github.io/) · [Résumé](https://krishnakapoor29.github.io/Krishna-Kapoor-Resume.pdf) · [Email me](mailto:krishna6342kapoor@gmail.com) · [Explore the telemetry lab](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
+## Embedded firmware and connected devices
+
+I build STM32 and ESP32 firmware, connect sensors to MQTT, and write Python tools that help engineers diagnose failures. Based in Bengaluru, I’m open to **embedded engineering roles and freelance projects**.
+
+### [Featured project · From sensor to MQTT](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
+
+A sensor suddenly reports **40°C**. Did the temperature change, or did a byte get corrupted in transit? Replay both cases without a board and follow the reading through the STM32 packet format, Python checks and MQTT gateway.
+
+[Packet format](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/docs/protocol.md)　·　[Gateway code](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/gateway.py)　·　[Bench procedure](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/docs/bring-up.md)
 
 ## [Embedded Projects · 30 STM32 labs](https://github.com/KrishnaKapoor29/embedded-projects)
 
@@ -21,20 +30,7 @@ These five standalone projects use the NUCLEO-F446RE. Each includes a wiring dia
 | [Signal anomaly inspector](https://github.com/KrishnaKapoor29/python-signal-inspector) | Two-state k-means anomaly detection for STM32 ADC logs with automated JSON reports |
 | [Embedded validation handbook](https://github.com/KrishnaKapoor29/embedded-validation-handbook) | Firmware requirements, interface specification, bench procedure and executable trace verification |
 
-## Integrated example
-
-### [From sensor to MQTT](https://github.com/KrishnaKapoor29/firmware-telemetry-lab)
-
-A sensor reports 40°C. Is the packet corrupt, or has the temperature changed? This demo follows a reading from an STM32 through packet validation and a Python anomaly detector. You can replay the failure cases without a board.
-
-| Area | Code and design notes |
-|---|---|
-| Embedded C / C++ | [STM32 HAL examples](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/tree/main/firmware) · signed sensor data and a fixed-memory filter |
-| UART · SPI · I2C · CAN | [Bench procedure](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/docs/bring-up.md) · loopback, framing and fault isolation |
-| IoT and Python automation | [MQTT replay and k-NN anomaly detection](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/gateway.py) |
-| Technical writing | [Interface specification](https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/docs/protocol.md) · byte layout, worked example and message delivery |
-
-The lab uses synthetic captures and host tests. Hardware validation is still pending.
+The telemetry demo uses synthetic captures. The 30 labs include host tests and Cortex-M4 builds. Physical board validation is pending.
 
 ## Work with me
 
