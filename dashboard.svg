@@ -211,7 +211,7 @@
 <text x="587" y="583" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#74b9ff">62 contributions in 30 days</text>
 <text x="587" y="610" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#acbed0">57 commits  ·  7 active days in 12 months</text>
 <text x="39" y="677" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#f2f7ff">3D contribution calendar</text>
-<text x="750" y="676" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#acbed0">2025-12-28   →   2026-12-30</text>
+<text x="750" y="676" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#acbed0">2025-12-28   →   2026-12-31</text>
 <polygon points="161,764.0 145,762.0 145,765.0 161,767.0" fill="#192939"/>
 <polygon points="161,764.0 177,758.0 177,761.0 161,767.0" fill="#253a50"/>
 <polygon points="161,756.0 177,758.0 161,764.0 145,762.0" fill="#33495f"/>
@@ -1328,6 +1328,9 @@
 <polygon points="994,904.2 978,902.2 978,905.2 994,907.2" fill="#192939"/>
 <polygon points="994,904.2 1010,898.2 1010,901.2 994,907.2" fill="#253a50"/>
 <polygon points="994,896.2 1010,898.2 994,904.2 978,902.2" fill="#33495f"/>
+<polygon points="977,910.2 961,908.2 961,911.2 977,913.2" fill="#192939"/>
+<polygon points="977,910.2 993,904.2 993,907.2 977,913.2" fill="#253a50"/>
+<polygon points="977,902.2 993,904.2 977,910.2 961,908.2" fill="#33495f"/>
 <text x="39" y="972" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#acbed0">Height scales with daily contributions</text>
-<text x="717" y="972" font-family="Consolas,monospace" font-size="16" font-weight="500" fill="#61edbd">SYNC  30 Dec 2026 · 23:48 UTC</text>
+<text x="717" y="972" font-family="Consolas,monospace" font-size="16" font-weight="500" fill="#61edbd">SYNC  31 Dec 2026 · 06:51 UTC</text>
 </svg>
